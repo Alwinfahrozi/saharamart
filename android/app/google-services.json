@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "849510345700",
+    "project_id": "saharamart-delivery",
+    "storage_bucket": "saharamart-delivery.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:849510345700:android:8bda994a86dc71854ab5f1",
+        "android_client_info": {
+          "package_name": "com.saharamart.delivery"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSk5-yH6fxMYIGNDGpeK88tWWXHOd9xwg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
